@@ -1,0 +1,1 @@
+"""FingerDraw.io vision subsystem."""
